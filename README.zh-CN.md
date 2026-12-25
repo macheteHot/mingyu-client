@@ -6,6 +6,22 @@
 
 服务端已开源：[macheteHot/mingyu-server](https://github.com/macheteHot/mingyu-server)。
 
+## 预览图
+
+<p align="center">
+  <img src="screenshots/zh-Hans/01-home-nowplaying.png" width="220" alt="正在播放">
+  <img src="screenshots/zh-Hans/02-home-main.png" width="220" alt="主页">
+  <img src="screenshots/zh-Hans/03-home-lyrics.png" width="220" alt="歌词">
+</p>
+<p align="center">
+  <img src="screenshots/zh-Hans/04-library-albums.png" width="220" alt="专辑">
+  <img src="screenshots/zh-Hans/05-library-downloads.png" width="220" alt="已下载">
+  <img src="screenshots/zh-Hans/06-home-settings.png" width="220" alt="设置">
+</p>
+<p align="center">
+  <img src="screenshots/zh-Hans/07-immersive.png" width="720" alt="沉浸播放">
+</p>
+
 ## 相关链接
 
 - [提交反馈](https://github.com/macheteHot/mingyu-client/issues/new)
